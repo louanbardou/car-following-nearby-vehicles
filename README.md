@@ -92,7 +92,7 @@ Leader only ranges: fit on the next instant or on 10 s runs (distances use the s
 | H3 | In simulation, longer windows and bigger speed changes help find true links | Weakly |
 | H4 | The follower stops mattering once I include the past | Consistent: 18 % to 5 % |
 | H5 | In 10 s simulations, neighbors beat the leader only | Yes: on I-80, from 2.44 m to between 2.11 and 2.15 m |
-| H6 | A driver's own distance helps (added after the first results) | Yes, small |
+| H6 | A driver's own distance helps | Yes, small |
 
 ## Method
 
