@@ -4,11 +4,11 @@ A driver mostly follows the car in front. I wanted to know if other cars matter 
 
 ## What I found
 
-1. **The second car ahead matters most.** Adding it to my linear model cuts the distance error over 10 s of simulation from 2.33 to 2.19 m on I-80 (6 % less) and from 3.67 to 3.19 m on US-101 (13 % less). Collisions go from 4.9 to 2.4 % and from 4.2 to 2.2 % of runs.
-2. **A driver's usual following distance helps a little.** I measure it over 20 s. Compared with the same law without it, the error after 30 s goes from 2.86 to 2.78 m on I-80 (3 % less) and from 5.17 to 4.96 m on US-101 (4 % less), while another driver's value gives 3.01 and 5.46 m. Collisions rise from 9 to 12 % and from 9 to 17 %.
-3. **At a single instant the gain is small.** With the second car ahead, the acceleration error goes from 0.960 to 0.950 m/s² on I-80 (1.0 % less) and from 1.066 to 1.051 on US-101 (1.4 % less).
-4. **The car behind matters less once I include the past.** On I-80 it passes my neighbor test in 18 % of 20 s windows without the past of the driver and leader, and in 5 % with it.
-5. **I can't call this influence.** In simulated traffic, where I know the links, the second car ahead passes the test in 45 % of windows with no link and in 49 % with one.
+1. **The second car ahead matters most.** When my model also sees it, the distance error over 10 s drops by 6 % on I-80 and 13 % on US-101, with about half as many collisions.
+2. **A driver's usual following distance helps a little.** Measuring it over their first 20 s lowers the error after 30 s by 3 to 4 %, but adds collisions.
+3. **At a single instant the gain is tiny**, about 1 % on the acceleration.
+4. **The car behind matters less once I include the past.** It passes my neighbor test 18 % of the time without the past of the driver and leader, and 5 % with it.
+5. **I can't call this influence.** In simulation, the second car ahead passes the test almost as often without a real link (45 %) as with one (49 %).
 
 ## The second car ahead
 
