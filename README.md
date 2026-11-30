@@ -8,7 +8,6 @@ A driver mostly follows the car in front. I wanted to know if other cars matter 
 2. **A driver's usual following distance helps a little.** Measuring it over their first 20 s lowers the error after 30 s by 3 to 4 %, but adds collisions.
 3. **At a single instant the gain is tiny**, about 1 % on the acceleration.
 4. **The car behind matters less once I include the past.** It passes my neighbor test 18 % of the time without the past of the driver and leader, and 5 % with it.
-5. **I can't call this influence.** In simulation, the second car ahead passes the test almost as often without a real link (45 %) as with one (49 %).
 
 ## The second car ahead
 
