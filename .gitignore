@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/
+runs/
+results/*
+!results/figures/
+!results/gifs/
+results/figures/*
+!results/figures/summary.png
+!results/figures/second_leader.png

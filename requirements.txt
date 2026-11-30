@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+torch
+matplotlib
+pillow
+joblib
